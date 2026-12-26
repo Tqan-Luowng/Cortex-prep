@@ -1,0 +1,23 @@
+# API Key và config nhạy cảm — KHÔNG commit lên GitHub
+.env
+
+# Python bytecode — tự sinh, không cần commit
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
